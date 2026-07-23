@@ -1,6 +1,6 @@
 {
   "currency": "LKR",
-  "note": "Items b1–b5 are SAMPLE listings (illustrative names, prices and AI-generated photos) so the demo looks populated. Items b6–b8 are blank placeholders. Replace ALL of it with the shop's real products, prices and photos before launch. See PLACEHOLDERS.md.",
+  "note": "ALL items are SAMPLE listings (illustrative names, prices and AI-generated photos) so the demo looks populated. b6-b8 REUSE earlier photos as stand-ins. None of this is the shop's real products, prices or arrangements. Replace everything before launch. See PLACEHOLDERS.md.",
   "products": [
     {
       "id": "b1",
@@ -44,27 +44,27 @@
     },
     {
       "id": "b6",
-      "name": "[FLOWER BASKET]",
-      "price": null,
+      "name": "Fresh Flower Basket",
+      "price": 5200,
       "occasions": ["congratulations", "sympathy"],
-      "image": "/images/placeholder-6.svg",
-      "description": "[SHORT DESCRIPTION — e.g. seasonal flower basket for home or hall]"
+      "image": "/images/white-lily.webp",
+      "description": "Seasonal flower basket for home or hall."
     },
     {
       "id": "b7",
-      "name": "[FLOWER GARLAND / MALA]",
-      "price": null,
+      "name": "Welcome Garland",
+      "price": 3500,
       "occasions": ["congratulations", "wedding-car"],
-      "image": "/images/placeholder-7.svg",
-      "description": "[SHORT DESCRIPTION — e.g. welcome garland for guests]"
+      "image": "/images/mixed-roses.webp",
+      "description": "Fresh welcome garland for guests and events."
     },
     {
       "id": "b8",
-      "name": "[BOUQUET NAME 8]",
-      "price": null,
+      "name": "Pastel Bouquet",
+      "price": 4200,
       "occasions": ["birthday"],
-      "image": "/images/placeholder-8.svg",
-      "description": "[SHORT DESCRIPTION — e.g. pastel mix in a hat box]"
+      "image": "/images/seasonal-bouquet.webp",
+      "description": "Soft pastel seasonal mix, gift wrapped."
     }
   ]
 }
