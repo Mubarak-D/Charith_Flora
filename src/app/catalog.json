@@ -1,0 +1,70 @@
+{
+  "currency": "LKR",
+  "note": "Items b1–b5 are SAMPLE listings (illustrative names, prices and AI-generated photos) so the demo looks populated. Items b6–b8 are blank placeholders. Replace ALL of it with the shop's real products, prices and photos before launch. See PLACEHOLDERS.md.",
+  "products": [
+    {
+      "id": "b1",
+      "name": "Bright Seasonal Bouquet",
+      "price": 4500,
+      "occasions": ["birthday", "congratulations"],
+      "image": "/images/seasonal-bouquet.webp",
+      "description": "Cheerful seasonal mix wrapped in kraft paper."
+    },
+    {
+      "id": "b2",
+      "name": "Red Rose Bouquet",
+      "price": 6500,
+      "occasions": ["anniversary"],
+      "image": "/images/red-roses.webp",
+      "description": "A dozen fresh red roses with baby's breath."
+    },
+    {
+      "id": "b3",
+      "name": "White Lily Tribute",
+      "price": 5500,
+      "occasions": ["sympathy"],
+      "image": "/images/white-lily.webp",
+      "description": "Calm white lilies and greenery for condolences."
+    },
+    {
+      "id": "b4",
+      "name": "Wedding Car Arrangement",
+      "price": null,
+      "occasions": ["wedding-car"],
+      "image": "/images/wedding-car.webp",
+      "description": "Fresh flowers and ribbon, fitted on site. Price on request."
+    },
+    {
+      "id": "b5",
+      "name": "Roses & Gerbera",
+      "price": 4900,
+      "occasions": ["birthday", "anniversary"],
+      "image": "/images/mixed-roses.webp",
+      "description": "Pink and coral roses with gerbera daisies."
+    },
+    {
+      "id": "b6",
+      "name": "[FLOWER BASKET]",
+      "price": null,
+      "occasions": ["congratulations", "sympathy"],
+      "image": "/images/placeholder-6.svg",
+      "description": "[SHORT DESCRIPTION — e.g. seasonal flower basket for home or hall]"
+    },
+    {
+      "id": "b7",
+      "name": "[FLOWER GARLAND / MALA]",
+      "price": null,
+      "occasions": ["congratulations", "wedding-car"],
+      "image": "/images/placeholder-7.svg",
+      "description": "[SHORT DESCRIPTION — e.g. welcome garland for guests]"
+    },
+    {
+      "id": "b8",
+      "name": "[BOUQUET NAME 8]",
+      "price": null,
+      "occasions": ["birthday"],
+      "image": "/images/placeholder-8.svg",
+      "description": "[SHORT DESCRIPTION — e.g. pastel mix in a hat box]"
+    }
+  ]
+}

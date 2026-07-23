@@ -1,0 +1,19 @@
+# Static export deploy. `next build` writes ./out (output: "export" in next.config.ts).
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Next emits the generated OG image with no file extension; force the type so
+# WhatsApp/Facebook link previews render it.
+[[headers]]
+  for = "/opengraph-image"
+  [headers.values]
+    Content-Type = "image/png"

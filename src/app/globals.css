@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  /* Fonts — from the Stitch "Botanical Editorial" system */
+  --font-serif: var(--font-eb-garamond), Georgia, serif;
+  --font-sans: var(--font-fira), system-ui, sans-serif;
+  --font-sinhala: var(--font-sinhala), var(--font-fira), sans-serif;
+
+  /* Palette — Stitch Botanical Editorial tokens */
+  --color-forest: #1c3a2a;
+  --color-forest-deep: #052416;
+  --color-fern: #466553;
+  --color-ivory: #fdf9f1;
+  --color-surface: #f7f3eb;
+  --color-surface-2: #f1ede6;
+  --color-blush: #ffd9dd;
+  --color-blush-soft: #f6e7e4;
+  --color-rose: #a43750;
+  --color-rose-hover: #85203a;
+  --color-ink: #1c1c17;
+  --color-muted: #424843;
+  --color-outline: #c2c8c1;
+  --color-gold: #e0a53b;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-hover: #1eb457;
+
+  --radius-card: 0.75rem;
+
+  --animate-fade-up: fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Editorial serif wants slightly tighter tracking at display sizes */
+.font-serif { letter-spacing: -0.01em; }
+
+.si { font-family: var(--font-sinhala); }
+
+/* Hide scrollbar on the horizontal occasion rail while keeping it scrollable */
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
